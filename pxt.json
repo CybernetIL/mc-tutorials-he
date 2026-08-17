@@ -1,0 +1,17 @@
+{
+  "name": "mc-tutorials-he",
+  "version": "0.0.1",
+  "description": "Cybernet Academy - Hebrew tutorials for Minecraft Education",
+  "dependencies": { "core": "*" },
+  "files": [
+    "README.md",
+    "chicken-rain.md",
+    "_locales/he/chicken-rain.md",
+    "_locales/he-IL/chicken-rain.md"
+  ],
+  "testFiles": [],
+  "public": true,
+  "targetVersions": { "target": "2.1.27", "targetId": "minecraft" },
+  "supportedTargets": ["minecraft"],
+  "preferredEditor": "tsprj"
+}
